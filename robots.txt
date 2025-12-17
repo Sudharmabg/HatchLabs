@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://hatchlabinnovations.com/sitemap.xml
+
+# Disallow crawling of admin or private directories (if any)
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.css$
+Disallow: /*.js$
+
+# Allow crawling of images
+Allow: /images/
